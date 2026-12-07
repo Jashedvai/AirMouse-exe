@@ -1,0 +1,23 @@
+name: Build AirMouseReceiver.exe
+# Copyright (c) 2026 Jashed
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build Windows Receiver
+        run: |
+          cd rust
+          cargo build --release
+          Copy-Item target\release\airmouse-receiver.exe ..\AirMouseReceiver.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AirMouseReceiver-Windows
+          path: AirMouseReceiver.exe
