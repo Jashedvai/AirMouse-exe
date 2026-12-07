@@ -47,7 +47,7 @@ namespace AirMouseReceiver
     internal class Program
     {
         private static int _wsPort = 8765;
-        private static string _pin = "900919";
+        private static string _pin = "607827";
 
         static void Main(string[] args)
         {

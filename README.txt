@@ -9,7 +9,7 @@ Quick Start (No External SDK Required):
    on port 8765.
 3. Allow local network access when Windows Firewall prompts.
 4. Connect from the AirMouse Android app or AirMouse Studio web console
-   using ws://169.254.8.1:8765/ws or pair PIN 900919.
+   using ws://169.254.8.1:8765/ws or pair PIN 607827.
 
 Optional Rust Build:
 Run build_exe.ps1 with Rust installed to compile the Rust binary inside rust/.
